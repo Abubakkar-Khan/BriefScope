@@ -2,8 +2,8 @@
 
 import { useMemo, useState } from "react";
 
-const sampleTopics = ["AI chips", "climate tech funding", "Pakistan economy"];
-const sourceNames = ["GDELT", "Google News", "Hacker News", "Reddit"];
+const sampleTopics = ["semiconductor supply chain", "climate tech funding", "Pakistan economy"];
+const sourceNames = ["Global News", "Market Coverage", "Tech Signals", "Public Discussion"];
 
 function toDateInput(date) {
   return date.toISOString().slice(0, 10);
@@ -33,7 +33,7 @@ function latestDate(articles = []) {
 }
 
 function displayEngine(provider) {
-  return provider ? "AI" : "Ready";
+  return provider ? "Active" : "Ready";
 }
 
 export default function Home() {
@@ -84,10 +84,10 @@ export default function Home() {
 
       <section className="hero" id="briefing" aria-labelledby="pageTitle">
         <div className="hero-copy">
-          <p className="eyebrow">Investor intelligence desk</p>
-          <h1 id="pageTitle">Market-moving news, summarized with sources.</h1>
+          <p className="eyebrow">Research briefing platform</p>
+          <h1 id="pageTitle">Market-moving news, organized into a clear brief.</h1>
           <p className="hero-text">
-            BriefScope scans open news signals, ranks the strongest developments, and turns them into a cited AI briefing for investors, operators, and research teams.
+            BriefScope scans open news signals, ranks the strongest developments, and turns them into a concise briefing with direct source links for teams that need context fast.
           </p>
 
           <div className="hero-metrics" aria-label="BriefScope coverage metrics">
@@ -100,8 +100,8 @@ export default function Home() {
               <p>Ranked sources</p>
             </div>
             <div>
-              <span>AI</span>
-              <p>Fast analysis</p>
+              <span>24/7</span>
+              <p>Source scanning</p>
             </div>
           </div>
         </div>
@@ -173,7 +173,7 @@ export default function Home() {
           </div>
           <div className="terminal-row">
             <span>03</span>
-            <p>Generate a cited summary, timeline, and investor-ready key points.</p>
+            <p>Produce a cited summary, timeline, and decision-ready key points.</p>
           </div>
         </div>
       </section>
@@ -211,7 +211,7 @@ export default function Home() {
             </div>
             <div>
               <span>{displayEngine(brief.aiProvider)}</span>
-              <p>Analysis engine</p>
+              <p>Briefing mode</p>
             </div>
           </div>
 
@@ -267,7 +267,7 @@ export default function Home() {
       {!brief && !error ? (
         <section className="empty-state" id="investors">
           <span className="index-number">01</span>
-          <p>Designed for investor memos, market monitoring, diligence calls, and fast thesis updates when a topic starts moving.</p>
+          <p>Designed for market monitoring, research notes, diligence calls, and fast updates when a topic starts moving.</p>
         </section>
       ) : null}
     </main>
