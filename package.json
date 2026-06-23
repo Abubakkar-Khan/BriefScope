@@ -1,0 +1,20 @@
+{
+  "name": "briefscope",
+  "version": "1.0.0",
+  "description": "AI news briefing MVP powered by Groq and free news sources.",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "16.2.9",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
